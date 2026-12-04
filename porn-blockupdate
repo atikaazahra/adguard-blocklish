@@ -1,14 +1,15 @@
 ! Description: all-blocked-domain
-! Last modified: 2026-11-25
+! Last modified: 2026-12-04
 ! https://github.com/atikaazahra/adguard-blocklish
 ! add key supporters
 !
-/^[a-z0-9]{11,18}\.(com|net|co|dev|cc|xyz|top|biz|icu|games|info|live|io|oi|cu|mobi|cn)$/$important
+/^[a-z0-9]{12,18}\.(com|net|co|dev|cc|xyz|top|biz|icu|games|info|live|io|oi|cu|mobi|cn)$/$important
 !
 /^[a-z0-9-\.]+o{5,}gle\.com$/$important
 !
 /192\.168\.1\.1$/$important
 !
+||lenteradigitalnusantara.com^$important
 ||xggd&f|x&gzo^$important
 ||zwniapdggxpsxev^$important
 ||s89uc5btm.dev^$important
