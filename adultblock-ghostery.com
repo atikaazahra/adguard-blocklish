@@ -1,7 +1,12 @@
 ! Description: Open-source all whitelist domain (Cleaned & Updated)
-! Last modified: 2026-11-27
+! Last modified: 2026-12-04
 ! https://github.com/atikaazahra/adguard-blocklish
 !
+@@||giggleacademy.com^$important
+@@||www-y2mate.com^$important
+@@||radius1.tridata.co.id^$important
+@@||awebanalysis.com^$important
+@@||browserleaks.com^$important
 @@||yahoo.com^$important
 @@||zoho.com^$important
 @@||firefox.com^$important
